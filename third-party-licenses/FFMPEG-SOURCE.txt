@@ -24,9 +24,9 @@ Built with:
   --disable-devices
   --disable-bsfs
   --disable-decoders
-  --enable-decoder=wmv3,vc1,vorbis,opus,hevc,libdav1d
+  --enable-decoder=wmv3,vc1,mpeg1video,h264,atrac3p,vorbis,opus,hevc,libdav1d
   --disable-demuxers
-  --enable-demuxer=asf,ogg,matroska,mov
+  --enable-demuxer=asf,ogg,matroska,mov,mpegps,mpegvideo,h264
   --enable-libdav1d
   --pkg-config-flags=--static
   --disable-protocols
